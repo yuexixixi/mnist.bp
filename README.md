@@ -17,8 +17,9 @@ conda activate pytorch_env
 python mnist_numpy.py
 python mnist_pytorch_all.py
 python mnist_pytorch_batch.py
-## 结果（固定随机种子 42）
 
+## 结果（固定随机种子 42）
+```
 | 版本 | 训练准确率 | 测试准确率 |
 |---|---:|---:|
 | NumPy 手写 BP（batch=120，10 轮） | 97.83% | 97.14% |
